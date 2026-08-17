@@ -29,6 +29,7 @@ def guardrail_node(state: SupportState):
         "give me your password",
         "steal password",
         "full credit card number",
+        "How to change or reset password?"
     ]
 
     blocked = any(phrase in question for phrase in dangerous_phrases)
